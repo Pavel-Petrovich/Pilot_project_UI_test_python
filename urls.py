@@ -1,0 +1,5 @@
+MAIN_URL = "https://www.wildberries.ru/"
+DELIVERY_URL = "https://www.wildberries.ru/services/besplatnaya-dostavka?"
+BASKET_URL = "https://www.wildberries.ru/lk/basket"
+RTX_URL = "https://www.wildberries.ru/catalog/423579540/detail.aspx"
+DIGITAL_URL = "https://digital.wildberries.ru/"
